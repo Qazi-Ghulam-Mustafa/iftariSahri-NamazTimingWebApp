@@ -24,13 +24,11 @@ body::before {
   z-index: 0;
 }
 
-.h3-title {
-  font-size: 1.5rem;
-  font-weight: 600;
-  margin-bottom: 20px;
-  text-align: center;
+.ramzanImage{
+  width: 150px;
+  height: 100px;
+  margin: 0 auto;
 }
-
 .main-container {
   width: 90%;
   max-width: 400px;
@@ -55,6 +53,7 @@ body::before {
   width: 100%;
   margin: 1px;
   font-size: 14px;
+  font-weight: 600;
   padding: 12px 16px;
   border-radius: 99px;
   border: 3px solid transparent;
@@ -83,11 +82,14 @@ body::before {
 .cityName {
   font-size: 1.80rem;
   font-weight: 600;
+  color: #ffffff;
 }
 
 .date {
   font-size: 1rem;
   font-weight: 500;
+  font-weight: 600;
+  color: white;
 }
 
 .sehariContainer {
@@ -98,16 +100,17 @@ body::before {
 }
 
 .sehari {
-  color: #e6e5e3;
+  color: #000000;
   margin: 0px 20px;
   font-size: 1.50rem;
   font-weight: 600;
 }
 
 .SeharTime {
-  color: #e6e5e3;
+  color: #000000;
   font-size: 1rem;
   font-weight: 500;
+  font-weight: 600;
 }
 
 .iftariContainer {
@@ -118,28 +121,41 @@ body::before {
 }
 
 .iftar {
-  color: #e6e5e3;
+  color: #000000;
   margin: 0px 20px;
   font-size: 1.50rem;
   font-weight: 600;
 }
 
 .iftarTime {
-  color: #e6e5e3;
+  color: #000000;
   font-size: 1rem;
   font-weight: 500;
+  font-weight: 600;
 }
 
 .prayerTimeTitle {
   text-align: center;
-  color: #000000;
-  margin-bottom: 30px;
+  color: #ffffff;
+  margin: 30px;
 }
 
 .namazTimingContainer {
-  
+  margin: 0px 30px;
+ 
 }
 
 .namazTiming {
   margin: 10px;
+  display: flex;
+  color: rgb(0, 0, 0);
+  justify-content: space-between;
+  align-items: center;
+
 }
+.namaz{
+color: rgb(0, 0, 0);
+font-size: 18px;
+font-weight: 600;
+}
+  

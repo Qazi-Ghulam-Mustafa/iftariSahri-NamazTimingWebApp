@@ -24,11 +24,12 @@ body::before {
   z-index: 0;
 }
 
-.ramzanImage{
+.ramzanImage {
   width: 150px;
   height: 100px;
   margin: 0 auto;
 }
+
 .main-container {
   width: 90%;
   max-width: 400px;
@@ -142,7 +143,7 @@ body::before {
 
 .namazTimingContainer {
   margin: 0px 30px;
- 
+
 }
 
 .namazTiming {
@@ -153,9 +154,36 @@ body::before {
   align-items: center;
 
 }
-.namaz{
-color: rgb(0, 0, 0);
-font-size: 18px;
-font-weight: 600;
+
+.namaz {
+  color: rgb(234, 203, 6);
+  font-size: 18px;
+  font-weight: 600;
 }
-  
+
+.search-city-img-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.error-img-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.regularText{
+  color: #000000;
+  text-align: center;
+  font-weight: 100;
+  font-size: 22px;
+  padding-bottom: 20px;
+}
+
+@media (max-width: 480px) {
+  .main-container {
+    padding: 15px;
+  }
+}

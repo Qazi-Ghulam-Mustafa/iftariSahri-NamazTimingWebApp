@@ -177,7 +177,7 @@ body::before {
 .regularText{
   color: #000000;
   text-align: center;
-  font-weight: 100;
+  font-weight: 500;
   font-size: 22px;
   padding-bottom: 20px;
 }

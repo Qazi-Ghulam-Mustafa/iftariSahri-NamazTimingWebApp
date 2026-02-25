@@ -12,11 +12,11 @@
     <main class="main-container">
         <img src="ramzan.png" alt="" class="ramzanImage">
         <header class="input-container">
-            <input class="input" placeholder="Search City" type="text" id="city">
-            <input type="text" class="input" placeholder="Search Country" id="country">
+            <input class="input" placeholder="Search City" type="text" id="cityInput">
+            <input type="text" class="input" placeholder="Search Country" id="countryInput">
         </header>
 
-        <section class="InformationContainer" style="display: none;">
+        <section class="InformationContainer" >
             <!-- City and date -->
             <div class="cityNameAndDateContainer">
                 <div class="cityName">Hyderabad</div>
@@ -24,58 +24,59 @@
             </div>
             <!-- Sehari -->
             <div class="sehariContainer">
-                <div class="sehari">Sehar</div>
-                <div class="SeharTime">6:00 AM</div>
+                <div class="sehari" id="sehagri">Sehar</div>
+                <div class="SeharTime" id="seharTime">6:00 AM</div>
             </div>
             <!-- Iftari -->
             <div class="iftariContainer">
-                <div class="iftar">Iftar</div>
-                <div class="iftarTime">7:00 PM</div>
+                <div class="iftar" id="iftar">Iftar</div>
+                <div class="iftarTime" id="iftarTime">7:00 PM</div>
             </div>
 
             <!-- Namaz Timmg -->
             <div class="namazTimingContainer">
                 <h2 class="prayerTimeTitle">Prayer Timings</h2>
                 <div class="namazTiming">
-                    <div class="namaz">Fajr</div>
-                    <div class="namaz">5:00 AM </div>
+                    <div class="namaz" id="namazFajr">Fajr</div>
+                    <div class="namaz" id="fajrTime">5:00 AM </div>
                 </div>
                 <div class="namazTiming">
-                    <div class="namaz">Dhuhr</div>
-                    <div class="namaz">1:00 PM</div>
+                    <div class="namaz" id="namazDhuhr">Dhuhr</div>
+                    <div class="namaz" id="dhuhrTime">1:00 PM</div>
                 </div>
                 <div class="namazTiming">
-                    <div class="namaz">Asr</div>
-                    <div class="namaz">4:30 PM</div>
+                    <div class="namaz" id="namazAsr">Asr</div>
+                    <div class="namaz" id="asrTime">4:30 PM</div>
                 </div>
                 <div class="namazTiming">
-                    <div class="namaz">Maghrib</div>
-                    <div class="namaz">7:00 PM</div>
+                    <div class="namaz" id="namazMaghrib">Maghrib</div>
+                    <div class="namaz" id="maghribTime">7:00 PM</div>
                 </div>
                 <div class="namazTiming">
-                    <div class="namaz">Isha</div>
-                    <div class="namaz">8:00 PM</div>
+                    <div class="namaz" id="namazIsha">Isha</div>
+                    <div class="namaz" id="ishaTime">8:00 PM</div>
                 </div>
             </div>
         </section>
         <section class="search-city-img-container">
             <img src="searchImage-removebg-preview.png" style="width: 200px; height: 200px;" alt="">
             <div>
-                <h1 style="font-weight: 400;text-align: center;padding:0px 10px 10px 10px;" > Search City</h1>
-                <h4 class="regularText"> FInd out The Sehar / Iftar & Prayer Timings</h4>
+                <h1 style="font-weight: 400;text-align: center;padding:0px 10px 10px 10px;"> Search City</h1>
+                <h4 class="regularText"> Find out The Sehar / Iftar & Prayer Timings</h4>
             </div>
 
         </section>
         <section class="error-img-container" style="display: none;">
             <img src="error-removebg-preview.png" style="width: 200px; height: 200px;" alt="Error Image">
             <div>
-                <h1  style="font-weight: 400;text-align: center;padding:0px 10px 10px 10px;" > City Not Found</h1>
+                <h1 style="font-weight: 400;text-align: center;padding:0px 10px 10px 10px;"> City Not Found</h1>
                 <h4 class="regularText"> Try to find another city</h4>
             </div>
 
         </section>
-
     </main>
+
+    <script src="script.js"></script>
 </body>
 
 </html>

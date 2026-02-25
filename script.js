@@ -1,0 +1,14 @@
+var cityInput = document.getElementById("cityInput");                              //getting City input element
+var countryInput = document.getElementById("countryInput");                        //getting country input element
+var InformationContainer = document.querySelector(".InformationContainer");        //getting InformationContainer element
+var searchCityImgContainer = document.querySelector(".search-city-img-container"); //getting searchCityImgContainer element
+var errorImgContainer = document.querySelector(".error-img-container");            //getting errorImgContainer element
+var cityNameElement = document.querySelector(".cityName");                         //getting cityName element
+var dateElement = document.querySelector(".date");                                 //getting date element
+var seharTime = document.getElementById("seharTime");                              //getting seharTime element
+var iftarTime = document.getElementById("iftarTime");                              // getting iftarTime element
+var fajrTime = document.getElementById("fajrTime");                                //getting fajrTime element
+var dhuhrTime = document.getElementById("dhuhrTime");                              //getting dhuhrTime element
+var asrTime = document.getElementById("asrTime");                                  //getting asrTime element
+var maghribTime = document.getElementById("maghribTime");                          //getting maghribTime element
+var ishaTime = document.getElementById("ishaTime");                                //getting ishaTime element

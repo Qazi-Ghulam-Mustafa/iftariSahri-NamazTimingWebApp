@@ -16,21 +16,21 @@
             <input type="text" class="input" placeholder="Search Country" id="countryInput">
         </header>
 
-        <section class="InformationContainer" >
+        <section class="InformationContainer">
             <!-- City and date -->
             <div class="cityNameAndDateContainer">
-                <div class="cityName">Hyderabad</div>
-                <div class="date">24 Feb</div>
+                <div class="cityName" id="cityName"></div>
+                <div class="date" id="currentDate"></div>
             </div>
             <!-- Sehari -->
             <div class="sehariContainer">
-                <div class="sehari" id="sehagri">Sehar</div>
-                <div class="SeharTime" id="seharTime">6:00 AM</div>
+                <div class="sehari" id="sehari">Sehar</div>
+                <div class="SeharTime" id="seharTime"></div>
             </div>
             <!-- Iftari -->
             <div class="iftariContainer">
                 <div class="iftar" id="iftar">Iftar</div>
-                <div class="iftarTime" id="iftarTime">7:00 PM</div>
+                <div class="iftarTime" id="iftarTime"></div>
             </div>
 
             <!-- Namaz Timmg -->
@@ -38,36 +38,37 @@
                 <h2 class="prayerTimeTitle">Prayer Timings</h2>
                 <div class="namazTiming">
                     <div class="namaz" id="namazFajr">Fajr</div>
-                    <div class="namaz" id="fajrTime">5:00 AM </div>
+                    <div class="namaz" id="fajrTime"></div>
                 </div>
                 <div class="namazTiming">
                     <div class="namaz" id="namazDhuhr">Dhuhr</div>
-                    <div class="namaz" id="dhuhrTime">1:00 PM</div>
+                    <div class="namaz" id="dhuhrTime"></div>
                 </div>
                 <div class="namazTiming">
                     <div class="namaz" id="namazAsr">Asr</div>
-                    <div class="namaz" id="asrTime">4:30 PM</div>
+                    <div class="namaz" id="asrTime"></div>
                 </div>
                 <div class="namazTiming">
                     <div class="namaz" id="namazMaghrib">Maghrib</div>
-                    <div class="namaz" id="maghribTime">7:00 PM</div>
+                    <div class="namaz" id="maghribTime"></div>
                 </div>
                 <div class="namazTiming">
                     <div class="namaz" id="namazIsha">Isha</div>
-                    <div class="namaz" id="ishaTime">8:00 PM</div>
+                    <div class="namaz" id="ishaTime"></div>
                 </div>
             </div>
         </section>
+        <!-- search city img -->
         <section class="search-city-img-container">
             <img src="searchImage-removebg-preview.png" style="width: 200px; height: 200px;" alt="">
             <div>
                 <h1 style="font-weight: 400;text-align: center;padding:0px 10px 10px 10px;"> Search City</h1>
                 <h4 class="regularText"> Find out The Sehar / Iftar & Prayer Timings</h4>
             </div>
-
+            <!-- Error occuring img -->
         </section>
         <section class="error-img-container" style="display: none;">
-            <img src="error-removebg-preview.png" style="width: 200px; height: 200px;" alt="Error Image">
+            <img src="error-removebg-preview.png" style="width: 20  0px; height: 200px;" alt="Error Image">
             <div>
                 <h1 style="font-weight: 400;text-align: center;padding:0px 10px 10px 10px;"> City Not Found</h1>
                 <h4 class="regularText"> Try to find another city</h4>

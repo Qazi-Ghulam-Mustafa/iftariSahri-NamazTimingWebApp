@@ -173,6 +173,7 @@ body::before {
   justify-content: center;
   align-items: center;
   flex-direction: column;
+  margin: auto;
 }
 .regularText{
   color: #000000;
